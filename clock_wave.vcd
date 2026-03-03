@@ -1,0 +1,104 @@
+$date
+     Feb 24, 2026       15:02:35
+$end
+
+$version
+ SystemC 2.3.4-Accellera --- Feb 19 2026 12:33:25
+$end
+
+$timescale
+     1 ps
+$end
+
+$scope module SystemC $end
+$var wire    1  aaaaa  system_clock       $end
+$var wire    1  aaaab  custom_clock       $end
+$upscope $end
+$enddefinitions  $end
+
+$comment
+All initial values are dumped below at time 0 sec = 0 timescale units.
+$end
+
+$dumpvars
+1aaaaa
+1aaaab
+$end
+
+#5000
+0aaaaa
+0aaaab
+
+#10000
+1aaaaa
+1aaaab
+
+#15000
+0aaaaa
+0aaaab
+
+#20000
+1aaaaa
+1aaaab
+
+#25000
+0aaaaa
+0aaaab
+
+#30000
+1aaaaa
+1aaaab
+
+#35000
+0aaaaa
+0aaaab
+
+#40000
+1aaaaa
+1aaaab
+
+#45000
+0aaaaa
+0aaaab
+
+#50000
+1aaaaa
+1aaaab
+
+#55000
+0aaaaa
+0aaaab
+
+#60000
+1aaaaa
+1aaaab
+
+#65000
+0aaaaa
+0aaaab
+
+#70000
+1aaaaa
+1aaaab
+
+#75000
+0aaaaa
+0aaaab
+
+#80000
+1aaaaa
+1aaaab
+
+#85000
+0aaaaa
+0aaaab
+
+#90000
+1aaaaa
+1aaaab
+
+#95000
+0aaaaa
+0aaaab
+
+#100000
